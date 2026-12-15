@@ -1,0 +1,23 @@
+name: Penlern
+destination: .
+targets:
+  Penlern:
+    type: application
+    platform: iOS
+    deployment: iOS 17.0
+    bundleIdentifier: com.penlern.app
+    infoPlist: Info.plist
+    sources:
+      - Models/*.swift
+      - ViewModels/*.swift
+      - Views/Components/*.swift
+      - Views/Lessons/*.swift
+      - Views/Alphabet/*.swift
+      - Services/*.swift
+      - Resources/*.swift
+    frameworks:
+      - SwiftUI
+      - SwiftData
+      - AVFoundation
+      - Speech
+      - Charts

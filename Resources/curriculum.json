@@ -1,0 +1,63 @@
+{
+  "units": [
+    {
+      "id": "unit_1",
+      "title": "Unit 1: First Steps & Café Culture",
+      "description": "Greetings, Politeness, Ordering Coffee & Food, Numbers 1–20",
+      "lessons": [
+        {
+          "id": "lesson_1_1",
+          "title": "Basic Greetings",
+          "words": [
+            {"greek": "Γεια σας", "english": "Hello (plural/formal)"},
+            {"greek": "Καλημέρα", "english": "Good morning"},
+            {"greek": "Τι κάνεις;", "english": "How are you?"},
+            {"greek": "Ευχαριστώ", "english": "Thank you"}
+          ]
+        },
+        {
+          "id": "lesson_1_2",
+          "title": "Ordering Coffee",
+          "words": [
+            {"greek": "Έναν φρέντο espresso, παρακαλώ", "english": "One freddo espresso, please"},
+            {"greek": "Πόσο κάνει;", "english": "How much is it?"},
+            {"greek": "Το λογαριασμό, παρακαλώ", "english": "The bill, please"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit_2",
+      "title": "Unit 2: Navigating the City & Daily Life",
+      "description": "Directions, Transit, Time, Weather, Shopping",
+      "lessons": [
+        {
+          "id": "lesson_2_1",
+          "title": "Asking for Directions",
+          "words": [
+            {"greek": "Πού είναι η στάση;", "english": "Where is the stop?"},
+            {"greek": "Στην ευθεία", "english": "Straight ahead"},
+            {"greek": "Στη δεξιά", "english": "To the right"},
+            {"greek": "Στην αριστερά", "english": "To the left"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit_3",
+      "title": "Unit 3: Expressing Opinions & Storytelling",
+      "description": "Past/Future tenses, Idioms, Emotions, Emergencies",
+      "lessons": [
+        {
+          "id": "lesson_3_1",
+          "title": "Expressing Feelings",
+          "words": [
+            {"greek": "Είμαι χαρούμενος", "english": "I am happy"},
+            {"greek": "Μου αρέσει αυτό", "english": "I like this"},
+            {"greek": "Περισσεύω", "english": "I have enough"}
+          ]
+        }
+      ]
+    }
+  ]
+}
