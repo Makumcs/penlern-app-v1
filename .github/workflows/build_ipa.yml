@@ -1,0 +1,19 @@
+name: Build Penlern IPA
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: macos-13
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Set up Swift
+        uses: swift-actions/setup-swift@v2
+
+      - name: Build IPA
+        run: |
+          chmod +x ./build_ipa.sh
+          ./build_ipa.sh
